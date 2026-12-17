@@ -1,0 +1,4 @@
+initCart();
+initCatalog();
+initValidation();
+initModal();

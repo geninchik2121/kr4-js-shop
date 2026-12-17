@@ -1,0 +1,259 @@
+/* Mobile First: компактная основа, затем расширение на планшете и desktop. */
+.container {
+  width: calc(100% - 32px);
+  max-width: 1200px;
+}
+main {
+  padding-top: 20px;
+}
+.site-header__inner {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 0;
+}
+.site-nav {
+  width: 100%;
+  min-width: 0;
+}
+.site-nav__list {
+  flex-wrap: wrap;
+  gap: 0 14px;
+}
+.site-nav__link {
+  min-height: 44px;
+  font-size: 0.88rem;
+}
+.hero {
+  padding: 24px;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+.hero__copy h1 {
+  font-size: clamp(2rem, 8vw, 4rem);
+}
+.hero__visual img {
+  max-height: 330px;
+}
+.category-grid,
+.product-grid,
+.catalog-results .product-grid,
+.benefits,
+.catalog-layout,
+.product-detail,
+.order-layout,
+.form-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+.category-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.category-card strong {
+  font-size: 0.9rem;
+  padding: 10px;
+}
+.section {
+  margin-top: 32px;
+}
+.section__heading {
+  flex-wrap: wrap;
+  align-items: start;
+}
+.filters {
+  position: static;
+}
+.filter-links {
+  display: flex;
+  gap: 5px 16px;
+  flex-wrap: wrap;
+}
+.filter-links a {
+  min-height: 44px;
+}
+.product-detail__info {
+  padding: 0;
+}
+.panel {
+  padding: 18px;
+}
+.footer-inner,
+.help-banner {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.table-wrapper {
+  overflow: visible;
+}
+.spec-table thead {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.spec-table tbody,
+.spec-table tr,
+.spec-table tbody th,
+.spec-table td {
+  display: block;
+  width: 100%;
+}
+.spec-table tbody th {
+  padding: 12px 16px 3px;
+  background: #f0f6f5;
+}
+.spec-table td {
+  padding: 5px 16px 12px;
+  border-top: 0;
+}
+@media (min-width: 600px) {
+  .container {
+    width: calc(100% - 48px);
+  }
+  .product-grid,
+  .catalog-results .product-grid,
+  .benefits,
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .site-header__inner {
+    flex-direction: row;
+    align-items: center;
+  }
+  .site-nav {
+    width: auto;
+  }
+  .site-nav__list {
+    justify-content: flex-end;
+  }
+  .hero {
+    padding: 32px;
+    grid-template-columns: 1fr 1fr;
+  }
+  .category-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .product-detail {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .footer-inner,
+  .help-banner {
+    flex-direction: row;
+    align-items: center;
+  }
+  .spec-table thead {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+  .spec-table tbody {
+    display: table-row-group;
+  }
+  .spec-table tr {
+    display: table-row;
+  }
+  .spec-table tbody th,
+  .spec-table td {
+    display: table-cell;
+    width: auto;
+    padding: 14px 18px;
+    border-top: 1px solid var(--color-border);
+    background: white;
+  }
+}
+@media (min-width: 900px) {
+  .container {
+    width: calc(100% - 64px);
+  }
+  .hero {
+    padding: 44px;
+  }
+  .hero__visual img {
+    max-height: none;
+  }
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .catalog-results .product-grid,
+  .benefits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .catalog-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+  .filters {
+    position: sticky;
+    top: 92px;
+  }
+  .filter-links {
+    display: block;
+  }
+  .order-layout {
+    grid-template-columns: 2fr 1fr;
+  }
+  .site-nav__list {
+    gap: 24px;
+  }
+  .site-nav__link {
+    font-size: 1rem;
+  }
+  main {
+    padding-top: 32px;
+  }
+  .section {
+    margin-top: 48px;
+  }
+}
+.mobile-menu {
+  display: none;
+}
+@media (max-width: 599px) {
+  .site-header__inner {
+    flex-direction: row;
+    align-items: center;
+    min-height: 64px;
+  }
+  .site-nav {
+    display: none;
+  }
+  .mobile-menu {
+    display: block;
+    position: relative;
+  }
+  .mobile-menu summary {
+    cursor: pointer;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 8px 14px;
+    background: #e6efed;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+  .mobile-nav {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    width: min(270px, 85vw);
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 12px 30px #152b3122;
+  }
+  .mobile-nav .site-nav__list {
+    display: grid;
+    gap: 0;
+  }
+  .mobile-nav a {
+    width: 100%;
+    padding: 10px;
+  }
+  .site-header {
+    z-index: 20;
+  }
+}

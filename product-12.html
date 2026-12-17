@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frame Wide | ПОРТ</title>
+    <meta name="description" content="Ультраширокий изогнутый монитор" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/validation.js"></script>
+    <script defer src="js/modal.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">К основному содержимому</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-header__logo"
+          href="index.html"
+          aria-label="ПОРТ — главная"
+          >ПОРТ<span>.</span></a
+        >
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+              <a
+                class="site-nav__link site-nav__link--active"
+                aria-current="page"
+                href="catalog.html"
+                >Каталог</a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="cart.html"
+                >Корзина <span data-cart-count class="count">0</span></a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="order.html">Заявка</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="faq.html">Помощь</a>
+            </li>
+          </ul>
+        </nav>
+        <details class="mobile-menu">
+          <summary>Меню ☰</summary>
+          <nav class="mobile-nav" aria-label="Основная навигация">
+            <ul class="site-nav__list">
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="index.html">Главная</a>
+              </li>
+              <li class="site-nav__item">
+                <a
+                  class="site-nav__link site-nav__link--active"
+                  aria-current="page"
+                  href="catalog.html"
+                  >Каталог</a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="cart.html"
+                  >Корзина <span data-cart-count class="count">0</span></a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="order.html">Заявка</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="contacts.html">Контакты</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="faq.html">Помощь</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> /
+        Frame Wide
+      </nav>
+      <section class="product-detail">
+        <div class="product-detail__visual">
+          <img
+            src="images/product-12.webp"
+            srcset="
+              images/product-12-small.webp 320w,
+              images/product-12.webp       640w
+            "
+            sizes="(max-width: 650px) 90vw, (max-width: 1023px) 45vw, 300px"
+            alt="Frame Wide — Мониторы"
+            width="640"
+            height="480"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="product-detail__info">
+          <p class="eyebrow">Мониторы</p>
+          <h1>Frame Wide</h1>
+          <p class="lead">Ультраширокий изогнутый монитор</p>
+          <p>★ 4.7 / 5 · Под заказ</p>
+          <p class="detail-price">39 990 ₽</p>
+          <div class="actions">
+            <button type="button" class="button" data-add="12" disabled>
+              Нет в наличии</button
+            ><a class="button button--outline" href="order.html?product=12"
+              >Оставить заявку</a
+            >
+            <p class="cart-notice" role="status"></p>
+            <button
+              class="button button--outline"
+              type="button"
+              data-open-dialog
+            >
+              Условия доставки
+            </button>
+          </div>
+          <dialog
+            class="modal-box"
+            id="delivery-dialog"
+            aria-labelledby="dialog-heading"
+          >
+            <h2 id="dialog-heading">Условия доставки</h2>
+            <p>
+              Самовывоз и доставка обсуждаются при оформлении заявки. Это
+              учебный магазин, реальной оплаты нет.
+            </p>
+            <form method="dialog"><button class="button">Закрыть</button></form>
+          </dialog>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Характеристики</h2>
+        <div
+          class="table-wrapper"
+          tabindex="0"
+          role="region"
+          aria-label="Таблица характеристик"
+        >
+          <table class="spec-table">
+            <caption>
+              Параметры Frame Wide
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Параметр</th>
+                <th scope="col">Значение</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Категория</th>
+                <td>Мониторы</td>
+              </tr>
+              <tr>
+                <th scope="row">Модель</th>
+                <td>Frame Wide</td>
+              </tr>
+              <tr>
+                <th scope="row">Характеристики</th>
+                <td>34″, VA, 3440×1440, 165 Гц</td>
+              </tr>
+              <tr>
+                <th scope="row">Рейтинг</th>
+                <td>4.7 / 5</td>
+              </tr>
+              <tr>
+                <th scope="row">Наличие</th>
+                <td>Под заказ</td>
+              </tr>
+              <tr>
+                <th scope="row">Гарантия</th>
+                <td>12 месяцев</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Смотрите также</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <span class="product-card__badge">Хит</span
+            ><a
+              class="product-card__image"
+              href="product-10.html"
+              aria-label="Подробнее о Frame 27"
+              ><img
+                src="images/product-10.webp"
+                srcset="
+                  images/product-10-small.webp 320w,
+                  images/product-10.webp       640w
+                "
+                sizes="(max-width: 650px) 90vw, (max-width: 1023px) 45vw, 300px"
+                alt="Frame 27 — Мониторы"
+                width="640"
+                height="480"
+                loading="lazy"
+            /></a>
+            <div class="product-card__body">
+              <p class="product-card__category">Мониторы · ★ 4.5</p>
+              <h3 class="product-card__title">Frame 27</h3>
+              <p class="product-card__description">
+                27-дюймовый монитор QHD для работы и игр
+              </p>
+              <p class="product-card__stock">В наличии</p>
+              <div class="product-card__bottom">
+                <strong class="product-card__price">23 990 ₽</strong
+                ><a class="button button--outline" href="product-10.html"
+                  >Подробнее</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <a
+              class="product-card__image"
+              href="product-11.html"
+              aria-label="Подробнее о Frame 24"
+              ><img
+                src="images/product-11.webp"
+                srcset="
+                  images/product-11-small.webp 320w,
+                  images/product-11.webp       640w
+                "
+                sizes="(max-width: 650px) 90vw, (max-width: 1023px) 45vw, 300px"
+                alt="Frame 24 — Мониторы"
+                width="640"
+                height="480"
+                loading="lazy"
+            /></a>
+            <div class="product-card__body">
+              <p class="product-card__category">Мониторы · ★ 4.6</p>
+              <h3 class="product-card__title">Frame 24</h3>
+              <p class="product-card__description">
+                Универсальный монитор с тонкими рамками
+              </p>
+              <p class="product-card__stock">В наличии</p>
+              <div class="product-card__bottom">
+                <strong class="product-card__price">14 990 ₽</strong
+                ><a class="button button--outline" href="product-11.html"
+                  >Подробнее</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a class="site-header__logo" href="index.html">ПОРТ<span>.</span></a>
+          <p>Учебный магазин компьютерной периферии.</p>
+        </div>
+        <div>
+          <a href="faq.html">Доставка и оплата</a
+          ><a href="contacts.html">Связаться с нами</a
+          ><a href="#top">Наверх ↑</a>
+        </div>
+        <p>© 2026 ПОРТ · Учебный проект</p>
+      </div>
+    </footer>
+  </body>
+</html>

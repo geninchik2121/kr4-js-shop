@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Axis Full | ПОРТ</title>
+    <meta
+      name="description"
+      content="Полноразмерная механика с цифровым блоком"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/validation.js"></script>
+    <script defer src="js/modal.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">К основному содержимому</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-header__logo"
+          href="index.html"
+          aria-label="ПОРТ — главная"
+          >ПОРТ<span>.</span></a
+        >
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+              <a
+                class="site-nav__link site-nav__link--active"
+                aria-current="page"
+                href="catalog.html"
+                >Каталог</a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="cart.html"
+                >Корзина <span data-cart-count class="count">0</span></a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="order.html">Заявка</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="faq.html">Помощь</a>
+            </li>
+          </ul>
+        </nav>
+        <details class="mobile-menu">
+          <summary>Меню ☰</summary>
+          <nav class="mobile-nav" aria-label="Основная навигация">
+            <ul class="site-nav__list">
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="index.html">Главная</a>
+              </li>
+              <li class="site-nav__item">
+                <a
+                  class="site-nav__link site-nav__link--active"
+                  aria-current="page"
+                  href="catalog.html"
+                  >Каталог</a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="cart.html"
+                  >Корзина <span data-cart-count class="count">0</span></a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="order.html">Заявка</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="contacts.html">Контакты</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="faq.html">Помощь</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> /
+        Axis Full
+      </nav>
+      <section class="product-detail">
+        <div class="product-detail__visual">
+          <img
+            src="images/product-3.webp"
+            srcset="
+              images/product-3-small.webp 320w,
+              images/product-3.webp       640w
+            "
+            sizes="(max-width: 650px) 90vw, (max-width: 1023px) 45vw, 300px"
+            alt="Axis Full — Клавиатуры"
+            width="640"
+            height="480"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="product-detail__info">
+          <p class="eyebrow">Клавиатуры</p>
+          <h1>Axis Full</h1>
+          <p class="lead">Полноразмерная механика с цифровым блоком</p>
+          <p>★ 4.8 / 5 · В наличии</p>
+          <p class="detail-price">7 990 ₽</p>
+          <div class="actions">
+            <button type="button" class="button" data-add="3">В корзину</button
+            ><a class="button button--outline" href="order.html?product=3"
+              >Оставить заявку</a
+            >
+            <p class="cart-notice" role="status"></p>
+            <button
+              class="button button--outline"
+              type="button"
+              data-open-dialog
+            >
+              Условия доставки
+            </button>
+          </div>
+          <dialog
+            class="modal-box"
+            id="delivery-dialog"
+            aria-labelledby="dialog-heading"
+          >
+            <h2 id="dialog-heading">Условия доставки</h2>
+            <p>
+              Самовывоз и доставка обсуждаются при оформлении заявки. Это
+              учебный магазин, реальной оплаты нет.
+            </p>
+            <form method="dialog"><button class="button">Закрыть</button></form>
+          </dialog>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Характеристики</h2>
+        <div
+          class="table-wrapper"
+          tabindex="0"
+          role="region"
+          aria-label="Таблица характеристик"
+        >
+          <table class="spec-table">
+            <caption>
+              Параметры Axis Full
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Параметр</th>
+                <th scope="col">Значение</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Категория</th>
+                <td>Клавиатуры</td>
+              </tr>
+              <tr>
+                <th scope="row">Модель</th>
+                <td>Axis Full</td>
+              </tr>
+              <tr>
+                <th scope="row">Характеристики</th>
+                <td>USB-C, 104 клавиши, RGB</td>
+              </tr>
+              <tr>
+                <th scope="row">Рейтинг</th>
+                <td>4.8 / 5</td>
+              </tr>
+              <tr>
+                <th scope="row">Наличие</th>
+                <td>В наличии</td>
+              </tr>
+              <tr>
+                <th scope="row">Гарантия</th>
+                <td>12 месяцев</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Смотрите также</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <span class="product-card__badge">Хит</span
+            ><a
+              class="product-card__image"
+              href="product.html"
+              aria-label="Подробнее о Axis K75"
+              ><img
+                src="images/product-1.webp"
+                srcset="
+                  images/product-1-small.webp 320w,
+                  images/product-1.webp       640w
+                "
+                sizes="(max-width: 650px) 90vw, (max-width: 1023px) 45vw, 300px"
+                alt="Axis K75 — Клавиатуры"
+                width="640"
+                height="480"
+                loading="lazy"
+            /></a>
+            <div class="product-card__body">
+              <p class="product-card__category">Клавиатуры · ★ 4.6</p>
+              <h3 class="product-card__title">Axis K75</h3>
+              <p class="product-card__description">
+                Механическая клавиатура 75% · тактильные переключатели
+              </p>
+              <p class="product-card__stock">В наличии</p>
+              <div class="product-card__bottom">
+                <strong class="product-card__price">6 490 ₽</strong
+                ><a class="button button--outline" href="product.html"
+                  >Подробнее</a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <span class="product-card__badge">Новинка</span
+            ><a
+              class="product-card__image"
+              href="product-2.html"
+              aria-label="Подробнее о Axis Mini"
+              ><img
+                src="images/product-2.webp"
+                srcset="
+                  images/product-2-small.webp 320w,
+                  images/product-2.webp       640w
+                "
+                sizes="(max-width: 650px) 90vw, (max-width: 1023px) 45vw, 300px"
+                alt="Axis Mini — Клавиатуры"
+                width="640"
+                height="480"
+                loading="lazy"
+            /></a>
+            <div class="product-card__body">
+              <p class="product-card__category">Клавиатуры · ★ 4.7</p>
+              <h3 class="product-card__title">Axis Mini</h3>
+              <p class="product-card__description">
+                Компактная механическая клавиатура в светлом корпусе
+              </p>
+              <p class="product-card__stock">В наличии</p>
+              <div class="product-card__bottom">
+                <strong class="product-card__price">4 790 ₽</strong
+                ><a class="button button--outline" href="product-2.html"
+                  >Подробнее</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a class="site-header__logo" href="index.html">ПОРТ<span>.</span></a>
+          <p>Учебный магазин компьютерной периферии.</p>
+        </div>
+        <div>
+          <a href="faq.html">Доставка и оплата</a
+          ><a href="contacts.html">Связаться с нами</a
+          ><a href="#top">Наверх ↑</a>
+        </div>
+        <p>© 2026 ПОРТ · Учебный проект</p>
+      </div>
+    </footer>
+  </body>
+</html>

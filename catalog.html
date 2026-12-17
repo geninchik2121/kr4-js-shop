@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог | ПОРТ</title>
+    <meta name="description" content="Поиск и фильтрация товаров" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/validation.js"></script>
+    <script defer src="js/modal.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">К основному содержимому</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-header__logo"
+          href="index.html"
+          aria-label="ПОРТ — главная"
+          >ПОРТ<span>.</span></a
+        >
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+              <a
+                class="site-nav__link site-nav__link--active"
+                aria-current="page"
+                href="catalog.html"
+                >Каталог</a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="cart.html"
+                >Корзина <span data-cart-count class="count">0</span></a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="order.html">Заявка</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="faq.html">Помощь</a>
+            </li>
+          </ul>
+        </nav>
+        <details class="mobile-menu">
+          <summary>Меню ☰</summary>
+          <nav class="mobile-nav" aria-label="Основная навигация">
+            <ul class="site-nav__list">
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="index.html">Главная</a>
+              </li>
+              <li class="site-nav__item">
+                <a
+                  class="site-nav__link site-nav__link--active"
+                  aria-current="page"
+                  href="catalog.html"
+                  >Каталог</a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="cart.html"
+                  >Корзина <span data-cart-count class="count">0</span></a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="order.html">Заявка</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="contacts.html">Контакты</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="faq.html">Помощь</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / Каталог
+      </nav>
+      <div class="page-heading">
+        <p class="eyebrow">12 моделей · 4 категории</p>
+        <h1>Каталог</h1>
+        <p>Найдите устройство по названию, категории и цене.</p>
+      </div>
+      <div class="catalog-layout">
+        <aside class="filters">
+          <h2>Фильтры</h2>
+          <div class="order-form__field">
+            <label for="search">Поиск по названию</label
+            ><input
+              id="search"
+              type="search"
+              placeholder="Например, Axis"
+              autocomplete="off"
+            />
+          </div>
+          <div class="order-form__field">
+            <label for="category">Категория</label
+            ><select id="category">
+              <option value="">Все товары</option>
+              <option value="keyboard">Клавиатуры</option>
+              <option value="mouse">Мыши</option>
+              <option value="headset">Наушники</option>
+              <option value="monitor">Мониторы</option>
+            </select>
+          </div>
+          <div class="order-form__field">
+            <label for="sort">Сортировка</label
+            ><select id="sort">
+              <option value="default">По умолчанию</option>
+              <option value="asc">Цена по возрастанию</option>
+              <option value="desc">Цена по убыванию</option>
+              <option value="title">По названию</option>
+            </select>
+          </div>
+          <div class="checkbox">
+            <input type="checkbox" id="available" /><label for="available"
+              >Только в наличии</label
+            >
+          </div>
+          <button
+            class="button button--outline"
+            id="clear-filters"
+            type="button"
+          >
+            Сбросить фильтры
+          </button>
+        </aside>
+        <div class="catalog-results">
+          <p id="result-count" role="status" aria-live="polite"></p>
+          <div id="product-list" class="product-grid"></div>
+          <section id="empty-state" class="panel" hidden>
+            <h2>Ничего не найдено</h2>
+            <p>Измените запрос или сбросьте фильтры.</p>
+            <button id="empty-reset" class="button" type="button">
+              Показать все товары
+            </button>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer id="contacts" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a class="site-header__logo" href="index.html">ПОРТ<span>.</span></a>
+          <p>Учебный магазин компьютерной периферии.</p>
+        </div>
+        <div>
+          <a href="faq.html">Доставка и оплата</a
+          ><a href="contacts.html">Связаться с нами</a
+          ><a href="#top">Наверх ↑</a>
+        </div>
+        <p>© 2026 ПОРТ · Учебный проект</p>
+      </div>
+    </footer>
+  </body>
+</html>

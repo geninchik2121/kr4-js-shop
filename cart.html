@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корзина | ПОРТ</title>
+    <meta name="description" content="Товары и итоговая стоимость" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/validation.js"></script>
+    <script defer src="js/modal.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">К основному содержимому</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-header__logo"
+          href="index.html"
+          aria-label="ПОРТ — главная"
+          >ПОРТ<span>.</span></a
+        >
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="site-nav__item">
+              <a
+                class="site-nav__link site-nav__link--active"
+                aria-current="page"
+                href="cart.html"
+                >Корзина <span data-cart-count class="count">0</span></a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="order.html">Заявка</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="faq.html">Помощь</a>
+            </li>
+          </ul>
+        </nav>
+        <details class="mobile-menu">
+          <summary>Меню ☰</summary>
+          <nav class="mobile-nav" aria-label="Основная навигация">
+            <ul class="site-nav__list">
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="index.html">Главная</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="catalog.html">Каталог</a>
+              </li>
+              <li class="site-nav__item">
+                <a
+                  class="site-nav__link site-nav__link--active"
+                  aria-current="page"
+                  href="cart.html"
+                  >Корзина <span data-cart-count class="count">0</span></a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="order.html">Заявка</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="contacts.html">Контакты</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="faq.html">Помощь</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / Корзина
+      </nav>
+      <div class="page-heading">
+        <h1>Корзина</h1>
+        <p>Управляйте количеством товаров и применяйте скидку.</p>
+      </div>
+      <div class="order-layout">
+        <section class="panel">
+          <h2>Ваши товары</h2>
+          <div id="cart-items"></div>
+          <p id="empty-cart">
+            Корзина пуста. <a href="catalog.html">Открыть каталог →</a>
+          </p>
+          <button id="clear-cart" type="button" class="button button--outline">
+            Очистить корзину
+          </button>
+        </section>
+        <aside class="panel">
+          <h2>Итого</h2>
+          <p>Товары: <strong id="cart-total">0 ₽</strong></p>
+          <p>Скидка: <strong id="cart-discount">0 ₽</strong></p>
+          <p class="detail-price" id="cart-final">0 ₽</p>
+          <div class="order-form__field">
+            <label for="promo">Промокод</label
+            ><input id="promo" placeholder="PORT10" />
+          </div>
+          <button type="button" class="button button--outline" id="apply-promo">
+            Применить
+          </button>
+          <p id="promo-message" role="status"></p>
+          <a id="checkout" class="button" href="order.html?product=other"
+            >К оформлению</a
+          >
+        </aside>
+      </div>
+    </main>
+    <footer id="contacts" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a class="site-header__logo" href="index.html">ПОРТ<span>.</span></a>
+          <p>Учебный магазин компьютерной периферии.</p>
+        </div>
+        <div>
+          <a href="faq.html">Доставка и оплата</a
+          ><a href="contacts.html">Связаться с нами</a
+          ><a href="#top">Наверх ↑</a>
+        </div>
+        <p>© 2026 ПОРТ · Учебный проект</p>
+      </div>
+    </footer>
+  </body>
+</html>

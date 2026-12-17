@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Заявка | ПОРТ</title>
+    <meta name="description" content="Форма демонстрационной заявки" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/cart.js"></script>
+    <script defer src="js/catalog.js"></script>
+    <script defer src="js/validation.js"></script>
+    <script defer src="js/modal.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">К основному содержимому</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a
+          class="site-header__logo"
+          href="index.html"
+          aria-label="ПОРТ — главная"
+          >ПОРТ<span>.</span></a
+        >
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="cart.html"
+                >Корзина <span data-cart-count class="count">0</span></a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a
+                class="site-nav__link site-nav__link--active"
+                aria-current="page"
+                href="order.html"
+                >Заявка</a
+              >
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="site-nav__item">
+              <a class="site-nav__link" href="faq.html">Помощь</a>
+            </li>
+          </ul>
+        </nav>
+        <details class="mobile-menu">
+          <summary>Меню ☰</summary>
+          <nav class="mobile-nav" aria-label="Основная навигация">
+            <ul class="site-nav__list">
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="index.html">Главная</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="catalog.html">Каталог</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="cart.html"
+                  >Корзина <span data-cart-count class="count">0</span></a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a
+                  class="site-nav__link site-nav__link--active"
+                  aria-current="page"
+                  href="order.html"
+                  >Заявка</a
+                >
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="contacts.html">Контакты</a>
+              </li>
+              <li class="site-nav__item">
+                <a class="site-nav__link" href="faq.html">Помощь</a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / Заявка
+      </nav>
+      <div class="page-heading">
+        <h1>Оформить заявку</h1>
+        <p>
+          Заполните данные — это демонстрационная форма, реальной отправки или
+          оплаты нет.
+        </p>
+      </div>
+      <div class="order-layout">
+        <section class="panel">
+          <h2>Контактные данные</h2>
+          <form
+            class="order-form"
+            id="order-form"
+            action="thanks.html"
+            method="get"
+            novalidate
+          >
+            <div class="form-grid">
+              <div class="order-form__field">
+                <label for="name">Имя *</label
+                ><input
+                  id="name"
+                  name="name"
+                  autocomplete="given-name"
+                  required
+                  minlength="2"
+                  placeholder="Александр"
+                  aria-describedby="name-error"
+                /><small id="name-error" class="field-error"></small>
+              </div>
+              <div class="order-form__field">
+                <label for="email">Электронная почта *</label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  placeholder="name@example.com"
+                  aria-describedby="email-error"
+                /><small id="email-error" class="field-error"></small>
+              </div>
+              <div class="order-form__field">
+                <label for="phone">Телефон *</label
+                ><input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  required
+                  placeholder="+7 900 000-00-00"
+                  aria-describedby="phone-error"
+                /><small id="phone-error" class="field-error"></small>
+              </div>
+              <div class="order-form__field">
+                <label for="product">Товар или тема *</label
+                ><select
+                  id="product"
+                  name="product"
+                  required
+                  aria-describedby="product-error"
+                >
+                  <option value="">Выберите товар</option>
+                  <option value="1">Axis K75</option>
+                  <option value="2">Axis Mini</option>
+                  <option value="3">Axis Full</option>
+                  <option value="4">Pulse M5</option>
+                  <option value="5">Pulse Air</option>
+                  <option value="6">Pulse Ergo</option>
+                  <option value="7">Wave H7</option>
+                  <option value="8">Wave Studio</option>
+                  <option value="9">Wave Air</option>
+                  <option value="10">Frame 27</option>
+                  <option value="11">Frame 24</option>
+                  <option value="12">Frame Wide</option>
+                  <option value="other">Консультация / корзина</option></select
+                ><small id="product-error" class="field-error"></small>
+              </div>
+            </div>
+            <div class="order-form__field">
+              <label for="comment">Комментарий</label
+              ><textarea
+                id="comment"
+                name="comment"
+                rows="4"
+                placeholder="Расскажите о своих пожеланиях"
+              ></textarea>
+            </div>
+            <div class="checkbox">
+              <input
+                type="checkbox"
+                id="consent"
+                name="consent"
+                required
+                aria-describedby="consent-error"
+              /><label for="consent"
+                >Согласен на обработку данных в демонстрационной форме *</label
+              >
+            </div>
+            <small id="consent-error" class="field-error"></small>
+            <p class="muted">
+              * Обязательные поля. Не вводите реальные личные данные.
+            </p>
+            <div id="form-message" role="status" aria-live="polite"></div>
+            <button class="button" type="submit">Подготовить заявку</button>
+          </form>
+        </section>
+        <aside class="panel order-summary">
+          <h2>Что дальше?</h2>
+          <ol>
+            <li>Выбираете устройство.</li>
+            <li>Заполняете форму.</li>
+            <li>Получаете подтверждение учебной заявки.</li>
+          </ol>
+          <a href="catalog.html">← Вернуться в каталог</a>
+        </aside>
+      </div>
+    </main>
+    <footer id="contacts" class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a class="site-header__logo" href="index.html">ПОРТ<span>.</span></a>
+          <p>Учебный магазин компьютерной периферии.</p>
+        </div>
+        <div>
+          <a href="faq.html">Доставка и оплата</a
+          ><a href="contacts.html">Связаться с нами</a
+          ><a href="#top">Наверх ↑</a>
+        </div>
+        <p>© 2026 ПОРТ · Учебный проект</p>
+      </div>
+    </footer>
+  </body>
+</html>
