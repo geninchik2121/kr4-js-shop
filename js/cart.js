@@ -132,7 +132,9 @@ function initCart() {
   });
   document.querySelector("#apply-promo")?.addEventListener("click", () => {
     promoActive =
-      document.querySelector("#promo").value.trim().toUpperCase() === "PORT10";
+      ["DONKED10", "PORT10"].includes(
+        document.querySelector("#promo").value.trim().toUpperCase(),
+      );
     saveStorage("port-promo-v4", promoActive);
     document.querySelector("#promo-message").textContent = promoActive
       ? "Скидка 10% применена."
@@ -140,7 +142,7 @@ function initCart() {
     updateCart();
   });
   if (promoActive && document.querySelector("#promo")) {
-    document.querySelector("#promo").value = "PORT10";
+    document.querySelector("#promo").value = "DONKED10";
     document.querySelector("#promo-message").textContent =
       "Скидка 10% применена.";
   }
